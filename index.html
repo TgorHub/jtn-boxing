@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JTN Boxing Club | Est. 1945</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .bg-jtn-red { background-color: #B22222; } /* Adjust to match your specific red */
+        .text-jtn-red { color: #B22222; }
+        .border-jtn-red { border-color: #B22222; }
+    </style>
+</head>
+<body class="bg-white text-black">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <span class="font-black text-xl tracking-tighter">JTN</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium uppercase tracking-widest">
+                <a href="#about" class="hover:text-jtn-red transition py-2">About</a>
+                <a href="#schedule" class="hover:text-jtn-red transition py-2">Treeniajat</a>
+                <a href="#billing" class="hover:text-jtn-red transition py-2">Maksut</a>
+                <a href="#location" class="bg-jtn-red text-white px-4 py-2 rounded">Tervetuloa</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center bg-gray-50 overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <!-- Optional: You can add a grayscale background image here -->
+            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1549711467-39799b30911c?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center"></div>
+        </div>
+        <div class="relative z-10 text-center px-6">
+            <img src="logo.svg" alt="JTN Logo" class="w-32 h-32 md:w-48 md:h-48 mx-auto mb-6">
+            <p class="text-jtn-red font-bold tracking-[0.3em] uppercase mb-2">Established 1945</p>
+            <h1 class="text-4xl md:text-7xl font-black tracking-tighter mb-6">Jyväskylän työväen nyrkkeilijät</h1>
+            <p class="max-w-xl mx-auto text-gray-600 text-lg mb-10">Modern training, timeless tradition. Join the JTN legacy of strength and discipline.</p>
+            <a href="#schedule" class="inline-block bg-black text-white px-10 py-4 rounded-full font-bold hover:bg-jtn-red transition-colors">Treeniajat</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6 max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl font-black mb-8 tracking-tight">OUR HERITAGE</h2>
+        <div class="w-16 h-1 bg-jtn-red mx-auto mb-8"></div>
+        <p class="text-xl text-gray-600 leading-relaxed">
+            Since 1945, JTN has stood as a pillar of the boxing community. We believe that boxing is more than a sport—it's a path to self-mastery. Our facility combines traditional boxing fundamentals with modern athletic conditioning to develop the complete athlete.
+        </p>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="py-24 bg-black text-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-black mb-4 text-center">Treeniajat</h2>
+            <p class="text-center mb-12 text-gray-400">Talvivuorot 10.8.2026–23.5.2027</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="border border-gray-800 p-8 rounded-xl hover:border-jtn-red transition">
+                    <h3 class="text-jtn-red font-bold mb-4">Maanantai</h3>
+                    <p class="text-3xl font-black">18.15 — 19.30</p>
+                </div>
+                <div class="border border-gray-800 p-8 rounded-xl hover:border-jtn-red transition">
+                    <h3 class="text-jtn-red font-bold mb-4">Keskiviikko</h3>
+                    <p class="text-3xl font-black">18.15 — 19.30</p>
+                </div>
+                <div class="border border-gray-800 p-8 rounded-xl hover:border-jtn-red transition">
+                    <h3 class="text-jtn-red font-bold mb-4">Perjantai</h3>
+                    <p class="text-3xl font-black">16.30 — 17.30</p>
+                </div>
+                <div class="border border-gray-800 p-8 rounded-xl hover:border-jtn-red transition">
+                    <h3 class="text-jtn-red font-bold mb-4">Lauantai</h3>
+                    <p class="text-3xl font-black">12.30 — 13.45</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Billing Section -->
+    <section id="billing" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-black mb-4">Maksut</h2>
+            <p class="text-gray-600">Choose the plan that fits your journey.</p>
+        </div>
+        <div class="max-w-2xl mx-auto bg-gray-50 p-10 border border-gray-200 rounded-3xl shadow-sm">
+            <h3 class="text-2xl font-bold mb-6 text-center">Harjoitusmaksut:</h3>
+            <div class="grid grid-cols-3 gap-4 text-center mb-10">
+                <div class="p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-xs font-bold text-gray-500 uppercase">KERTAMAKSU</p>
+                    <p class="text-3xl font-black">4 €</p>
+                </div>
+                <div class="p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-xs font-bold text-gray-500 uppercase">KUUKAUSI</p>
+                    <p class="text-3xl font-black">30 €</p>
+                </div>
+                <div class="p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-xs font-bold text-gray-500 uppercase">KAUSI</p>
+                    <p class="text-3xl font-black">90 €</p>
+                </div>
+            </div>
+            <div class="bg-gray-100 p-6 rounded-xl text-center border border-gray-200">
+                <p class="text-gray-800 font-bold mb-2">Seuran tilinumero:</p>
+                <p class="text-2xl font-mono font-bold">FI93 5290 0240 1082 31</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="py-24 px-6 max-w-6xl mx-auto text-center">
+        <h2 class="text-4xl font-black mb-8 tracking-tight">Sijainti</h2>
+        <div class="w-16 h-1 bg-jtn-red mx-auto mb-8"></div>
+        <div class="flex justify-center">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1859.3492633012552!2d25.7696690779264!3d62.223515976089594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x468573ffa477c1bd%3A0xd6553d708d975746!2sKuokkalan%20Graniitti!5e0!3m2!1sfi!2sfi!4v1797356012179!5m2!1sfi!2sfi" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div>
+                <div class="flex items-center gap-2 mb-2">
+                    <img src="logo.svg" alt="JTN Logo" class="h-8 w-8 object-contain">
+                    <span class="font-black text-lg tracking-tighter">JTN</span>
+                </div>
+                <p class="text-gray-500 text-sm">© 2026 JTN Boxing Club. Est. 1945.</p>
+            </div>
+            <div class="text-center">
+                <p class="text-sm font-bold uppercase mb-2">Contact Us</p>
+                <p class="text-gray-600">info@jtnboxing.com</p>
+                <p class="text-gray-600">123 Boxing Way, Local City</p>
+            </div>
+            <div class="flex space-x-4">
+                <a href="#" class="text-gray-400 hover:text-jtn-red">Instagram</a>
+                <a href="#" class="text-gray-400 hover:text-jtn-red">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
