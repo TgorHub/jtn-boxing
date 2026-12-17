@@ -32,10 +32,6 @@ jobs:
       - name: Build CSS
         run: npm run build:css
 
-      - name: Setup Pages
-        id: setup-pages
-        uses: actions/setup-pages@v1
-
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
