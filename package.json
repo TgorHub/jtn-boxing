@@ -1,0 +1,28 @@
+{
+  "name": "jtn-boxing",
+  "version": "1.0.0",
+  "description": "A modern one-page website for a local boxing club.",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "npx tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TgorHub/jtn-boxing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TgorHub/jtn-boxing/issues"
+  },
+  "homepage": "https://github.com/TgorHub/jtn-boxing#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5"
+  }
+}
