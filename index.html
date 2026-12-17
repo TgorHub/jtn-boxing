@@ -13,6 +13,11 @@
         .bg-jtn-red { background-color: #B22222; } /* Adjust to match your specific red */
         .text-jtn-red { color: #B22222; }
         .border-jtn-red { border-color: #B22222; }
+
+        /* Spotlight / Vignette effect */
+        .hero-overlay {
+            background: radial-gradient(circle at center, rgba(0,0,0,0) 0%, rgba(0,0,0,0.8) 100%);
+        }
     </style>
 </head>
 <body class="bg-white text-black">
@@ -32,18 +37,18 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header class="relative h-screen flex items-center justify-center bg-gray-50 overflow-hidden">
-        <div class="absolute inset-0 opacity-10">
+    <header class="relative h-screen flex items-center justify-center bg-neutral-950 overflow-hidden">
+        <div class="absolute inset-0 opacity-40">
             <!-- Optional: You can add a grayscale background image here -->
             <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1549711467-39799b30911c?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center"></div>
         </div>
-        <div class="relative z-10 text-center px-6">
+        <div class="absolute inset-0 hero-overlay"></div>
+        <div class="relative z-20 text-center px-6 text-white">
             <img src="logo.svg" alt="JTN Logo" class="w-32 h-32 md:w-48 md:h-48 mx-auto mb-6">
             <p class="text-jtn-red font-bold tracking-[0.3em] uppercase mb-2">Established 1945</p>
             <h1 class="text-4xl md:text-7xl font-black tracking-tighter mb-6">Jyväskylän työväen nyrkkeilijät</h1>
-            <p class="max-w-xl mx-auto text-gray-600 text-lg mb-10">Modern training, timeless tradition. Join the JTN legacy of strength and discipline.</p>
-            <a href="#schedule" class="inline-block bg-black text-white px-10 py-4 rounded-full font-bold hover:bg-jtn-red transition-colors">Treeniajat</a>
+            <p class="max-w-xl mx-auto text-gray-300 text-lg mb-10">Modern training, timeless tradition. Join the JTN legacy of strength and discipline.</p>
+            <a href="#schedule" class="inline-block bg-white text-black px-10 py-4 rounded-full font-bold hover:bg-jtn-red hover:text-white transition-colors">Treeniajat</a>
         </div>
     </header>
 
